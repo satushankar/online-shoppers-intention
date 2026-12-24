@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.22"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="420" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="20" fill="url(#glow)"/>
+<text x="48" y="70" font-size="14" font-weight="700" letter-spacing="2.5" fill="#2dd4bf">ML PROJECT 02 · TABULAR · SUPERVISED</text>
+<text x="46" y="134" font-size="50" font-weight="800" fill="#f8fafc">Online Shoppers Intention</text>
+<text x="48" y="178" font-size="22" fill="#cbd5e1">Will this website visit end in a purchase?</text>
+<text x="48" y="232" font-size="13" font-weight="600" letter-spacing="1.5" fill="#64748b">PIPELINE</text>
+<rect x="48" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/>
+<text x="114.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">12,330 visits</text>
+<path d="M184 277.0 h12" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M196 272.0 l7 5 l-7 5 z" fill="#2dd4bf"/>
+<rect x="202" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/>
+<text x="268.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Clean + split</text>
+<path d="M338 277.0 h12" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M350 272.0 l7 5 l-7 5 z" fill="#2dd4bf"/>
+<rect x="356" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/>
+<text x="422.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Scale + encode</text>
+<path d="M492 277.0 h12" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M504 272.0 l7 5 l-7 5 z" fill="#2dd4bf"/>
+<rect x="510" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/>
+<text x="576.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Random Forest</text>
+<path d="M646 277.0 h12" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M658 272.0 l7 5 l-7 5 z" fill="#2dd4bf"/>
+<rect x="664" y="248" width="132" height="58" rx="12" fill="#1e293b" stroke="#2dd4bf" stroke-opacity="0.55"/>
+<text x="730.0" y="283" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Threshold</text>
+<text x="48" y="372" font-size="15" fill="#94a3b8">Python · pandas · scikit-learn · matplotlib · Jupyter</text>
+<rect x="844" y="48" width="316" height="324" rx="18" fill="#0f172a" fill-opacity="0.65" stroke="#334155"/>
+<rect x="900" y="213.42857142857142" width="52" height="48.57142857142858" rx="6" fill="#2dd4bf" fill-opacity="0.45"/>
+<text x="926" y="205.42857142857142" text-anchor="middle" font-size="13" fill="#e2e8f0">0.500</text>
+<text x="926" y="280" text-anchor="middle" font-size="12" fill="#94a3b8">Dummy</text>
+<rect x="985" y="113.8571428571428" width="52" height="148.1428571428572" rx="6" fill="#2dd4bf" fill-opacity="0.45"/>
+<text x="1011" y="105.8571428571428" text-anchor="middle" font-size="13" fill="#e2e8f0">0.910</text>
+<text x="1011" y="280" text-anchor="middle" font-size="12" fill="#94a3b8">Log. Reg.</text>
+<rect x="1070" y="109.24285714285713" width="52" height="152.75714285714287" rx="6" fill="#2dd4bf" fill-opacity="1"/>
+<text x="1096" y="101.24285714285713" text-anchor="middle" font-size="13" fill="#e2e8f0">0.929</text>
+<text x="1096" y="280" text-anchor="middle" font-size="12" fill="#94a3b8">Random Forest</text>
+<text x="868" y="330" font-size="34" font-weight="800" fill="#2dd4bf">0.929</text>
+<text x="868" y="355" font-size="14" fill="#94a3b8">ROC-AUC, Random Forest</text>
+</svg>

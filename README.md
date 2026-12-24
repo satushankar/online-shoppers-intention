@@ -83,3 +83,4 @@ The first cell downloads the data.
 1. [Sentiment Analysis](https://github.com/satushankar/sentiment-analysis): text, supervised
 2. **Online Shoppers Intention** (this one): tabular, supervised, imbalanced classes
 3. [Customer Segmentation](https://github.com/satushankar/customer-segmentation): unsupervised, K-Means
+4. [Digit Recognition](https://github.com/satushankar/digit-recognition): computer vision, deep learning, CNN
